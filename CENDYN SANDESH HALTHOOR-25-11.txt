@@ -1,0 +1,139 @@
+SANDESH HALTHOOR
+Technical Support Engineer | Cloud Application Support | Production Support
+Bangalore, India ·                  +91 6363923963 ·          Sandeshhalthoor95@gmail.com
+LinkedIn:  https://www.linkedin.com/in/sandesh-h-859535314/
+Support Engineer    SQL/PLSQL/Unix /Linux/ Python/Cloud/DevOps/GCP
+GitHub:    https://github.com/shalthoor
+
+PROFESSIONAL SUMMARY:
+Technical Support Engineer with 4+ years of experience in application support, incident management, database operations, and customer service. Most recently supported Cendyn’s hospitality technology products, including RevIntel, GuestRev, and GroupRev. Experienced in troubleshooting application and cloud-resource issues in Google Cloud Platform (GCP), reviewing logs and monitoring alerts, and using SQL, Linux/Unix, Python, and ticketing tools to investigate incidents. Skilled at managing support tickets, communicating with clients, meeting SLAs, and coordinating with L2/L3, development, and QA teams.
+
+Responsibilities:
+
+*Customer Support: Provide first-level technical support to customers. Respond to inquiries, troubleshoot issues, and resolve problems in a timely and professional manner. Ensure a high level of customer satisfaction through effective communication and problem resolution.
+
+*Incident Management: Monitor and triage incoming support requests via various channels (phone, email, ticketing system) and prioritize them based on urgency and impact. Log and track all customer interactions, activities, and resolutions accurately in the ticketing system.
+
+*Troubleshooting: Diagnose and resolve basic technical issues related to systems, applications, and infrastructure. Utilize knowledge bases, troubleshooting guides, and documented procedures to identify solutions or escalate to higher-level support teams when necessary.
+
+*Documentation and Knowledge Sharing: Contribute to the creation and maintenance of knowledge base articles, FAQs, and troubleshooting guides. Document common issues, their resolutions, and best practices to facilitate self-service for customers and improve overall efficiency.
+
+*Escalation Management: Escalate complex or unresolved issues to the appropriate L2 or L3 support teams, providing detailed information and following escalation procedures. Collaborate with higher-level support teams to ensure prompt and effective resolution of customer issues.
+
+*Collaboration and Communication: Collaborate with cross-functional teams, including developers, system administrators, and business analysts, to resolve customer issues and provide timely updates to customers.
+
+*Problem Management: Investigate and resolve recurring issues by identifying root causes and working with development teams to implement long-term fixes.
+
+*System Monitoring: Utilize monitoring and alerting tools (e.g., Splunk, AppDynamics, Elastic Search) to proactively identify and address potential issues.
+
+*Environment Management: Build and maintain both production and non-production environments, ensuring they are configured and functioning properly.
+
+*Database Management: Work with databases, including writing and optimizing SQL queries, understanding database performance, and addressing related issues.
+
+*Automation and Scripting: Develop and maintain scripts using Python, Perl, Bash, or Shell to automate routine tasks and improve system efficiency.
+
+*Scheduler Management: Manage and troubleshoot job scheduling tools like Autosys, Control-M, ensuring tasks run smoothly.
+
+
+•	BTECH:  Reva Institute of Technology and Management, Bangalore under VTU Secured with  67%
+
+EDUCATIONAL QALIFICATIONS:
+ WORK EXPERIENCE
+•	Technical Support Engineer II at “CENDYN INDIA PRIVATE LIMITED”  Apr 2025 -Aug 2026
+•	Contributed to Cendyn's hospitality product suite (RevIntel, GuestRev, GroupRev) as part of a client engagement.
+•	Working as Technical Support Engineer in “Shankarnarayana Construction Pvt Ltd” Bangalore from August 2022 – March 2025.
+
+Project : Cendyn Hospitality Product Support (RevIntel / GuestRev / GroupRev)
+•	Client: Cendyn (Hospitality Domain)
+•	Duration: April 2025 – August 2026
+•	Role: Database / Production Support Engineer
+•	Skills: SQL, UNIX, PL/SQL, Python, API, Postman, Jira, Database, Monitoring, Cloud, GCP.
+•	Platform: BMC remedy /gcp /Jira /Zendesk
+
+
+Product Context:
+•	RevIntel — Cendyn's business intelligence and revenue analytics tool, aggregating property performance, booking, and revenue data to support hotel revenue management decisions.
+•	GuestRev — Guest intelligence product supporting CRM, marketing, and guest profiling.
+•	GroupRev — Group sales and revenue analytics supporting group and event business optimization.
+
+
+
+
+Contributions:
+Application & Production Support
+•	Troubleshoot application access issues, login failures, timeouts, and HTTP errors.
+•	Review application and system logs to identify errors, failed transactions, and performance issues.
+•	Check services, server resources, database connectivity, configurations, and dependencies.
+•	Follow incidents through resolution; document findings, workarounds, and root causes.
+
+Network Troubleshooting
+•	Troubleshoot connectivity using the OSI model—from physical connections and IP/DNS to ports, firewalls, TLS, and application endpoints.
+•	Use tools such as ping, traceroute, nslookup, curl, and Postman to isolate network and API issues.
+
+Cloud Support & Log Analysis
+•	Troubleshoot cloud applications, virtual machines, containers, permissions, deployments, and service connectivity.
+•	Review cloud metrics, alerts, audit events, and logs using AWS CloudWatch, Azure Monitor, or Google Cloud Operations.
+•	Correlate logs by timestamp and request ID to pinpoint issues and support incident resolution.
+
+•	Provided production support across RevIntel, GuestRev, and GroupRev, troubleshooting BI dashboards, data pipelines, and reporting discrepancies for hospitality clients.
+•	Analyzed and resolved customer tickets for revenue, booking, and group sales data issues within defined SLAs.
+•	Performed data cleansing, uplift, and initial data loads using SQL to ensure accurate reporting in RevIntel.
+•	Supported ad hoc report and bill generation requests for hotel clients.
+•	Troubleshot data pipeline and ETL issues affecting RevIntel dashboards and analytics.
+•	Coordinated multi-team efforts (L1/L2/L3, development, QA) to drive customer cases to closure.
+•	Co-authored documentation and checklists to help customers troubleshoot common product issues.
+•	Prepared test data and worked closely with QA teams for product validation.
+•	Achieved 100% top scores in customer satisfaction surveys.
+•	Provided backend workarounds and timely resolutions to minimize client downtime.
+
+Project : Shankaranarayana Constructions Private Limited -End-User and Business Application Support Role: L1 Support Engineer
+•	Handled incoming client and user calls, emails, and support requests in a professional and timely manner.
+•	Logged incidents, gathered relevant details, categorized requests, and prioritized issues based on urgency and business impact.
+•	Provided first-level troubleshooting for common application, account-access, connectivity, and workstation issues.
+•	Guided users through documented troubleshooting steps and confirmed service restoration where possible.
+•	Escalated unresolved or complex incidents to the appropriate support team with clear notes and diagnostic information.
+•	Followed up with users on open tickets and communicated progress and resolution details.
+•	Maintained accurate ticket records and contributed common solutions to support documentation.
+
+  General Responsibilities (Technical Support Engineer 2)
+•	Provide first-level and second-level technical support to customers via phone, email, and ticketing systems with professional and timely resolution.
+•	Monitor and triage incoming support requests, prioritizing by urgency and impact; log and track interactions accurately.
+•	Diagnose and resolve technical issues related to hospitality applications, BI tools, and infrastructure.
+•	Possess specialist knowledge of supported applications and assist with systems integrations.
+•	Manage the ticketed query system, responding within agreed SLAs.
+•	Escalate complex issues to L2/L3 teams following established escalation procedures.
+•	Investigate recurring issues, identify root causes, and collaborate with development teams on permanent fixes.
+•	Use monitoring and alerting tools (Splunk, AppDynamics, Elastic Search, Kibana) to proactively identify issues.
+•	Build and maintain production and non-production environments with proper configuration.
+•	Write and optimize SQL queries, understand database performance, and resolve related issues.
+•	Develop automation scripts using Python, Perl, Bash, or Shell to improve efficiency.
+•	Manage job scheduling tools (Autosys, Control-M, crontab) to ensure smooth task execution.
+•	Mentor junior team members and support team upskilling through knowledge sharing.
+•	Work within the ITIL framework for incident, change, and problem management.
+•	Accurately complete daily, weekly, and monthly requests/reports and apply new configurations to applications.
+•	Identify opportunities for process improvement, automation, and efficiency gains within the application support function
+
+
+TECHNICAL SKILLS
+•	Monitoring & Observability: Grafana, Prometheus, Datadog, New Relic, Dynatrace, CloudWatch, Azure Monitor  
+•	Cloud Troubleshooting: AWS CloudWatch, AWS Systems Manager, Azure Monitor, Azure Log Analytics, Google Cloud Operations (Logging and Monitoring), cloud provider CLI tools  
+•	Technical Support & Ticketing: ServiceNow, Jira Service Management, Zendesk, Freshservice, BMC Remedy  
+•	Networking & Diagnostics: Wireshark, tcpdump, ping, traceroute, nslookup, dig, curl, netstat, ss, Test-NetConnection  
+•	OS & Remote Support: Windows Server, SSH, RDP, PuTTY, PowerShell, Bash  
+•	Containers & Infrastructure: Docker, Kubernetes, Terraform, Ansible  
+•	Version Control & CI/CD: Git, GitHub, GitLab, Jenkins
+•	Monitoring & Logging: Kibana, Splunk, Elasticsearch, AppDynamics, Grafana, Prometheus  
+•	Cloud & Troubleshooting: AWS CloudWatch, Azure Monitor, Google Cloud Operations, Wireshark, tcpdump, curl, PowerShell  
+•	Ticketing & Support: ServiceNow, Jira, BMC Remedy, Postman, API testing  
+•	Job Scheduling: Crontab, Control-M, AutoSys  
+•	Languages & Scripting: SQL, PL/SQL, MySQL, Python, Bash/Shell, PowerShell  
+•	Platforms: Windows, Linux, Unix  
+•	Cloud & Infrastructure: AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform
+PERSONAL DETAILS:
+Email		                  : Sandeshhalthoor95@gmail.com          
+Nationality                           : Indian
+Gender	                                : Male.                                                         
+Language                             : English, Kannada, Hindi, Telugu.
+Linked In profile                 : www.linkedin.com/in/sandesh-halthoor-859535314/
+                                              : https://github.com/shalthoor
+
