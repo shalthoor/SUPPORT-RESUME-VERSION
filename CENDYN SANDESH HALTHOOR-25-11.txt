@@ -53,7 +53,7 @@ TECHNICAL SKILLS
 •	Platforms: Windows, Linux, Unix  
 •	Cloud & Infrastructure: AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform
 
-Product Context: Cendyn Hospitality Product Support (RevIntel / GuestRev / GroupRev)
+Project: Product Context: Cendyn Hospitality Product Support (RevIntel / GuestRev / GroupRev)
 •	RevIntel — Cendyn's business intelligence and revenue analytics tool, aggregating property performance, booking, and revenue data to support hotel revenue management decisions.
 •	GuestRev — Guest intelligence product supporting CRM, marketing, and guest profiling.
 •	GroupRev — Group sales and revenue analytics supporting group and event business optimization.
