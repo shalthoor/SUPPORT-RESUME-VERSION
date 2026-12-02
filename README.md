@@ -134,6 +134,7 @@ fatal: pathspec 'CENDYN' did not match any files
 Solution:
 git add "CENDYN SANDESH HALTHOOR-25-11.txt"
 Explanation: PowerShell passes unquoted words as separate arguments.
+
 Issue 2: Nothing added to commit
 You executed:
 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026 V12"
@@ -143,6 +144,7 @@ Reason: Git had no newly staged changes. Your DOCX file was untracked, and the T
 Solution:
 git add "CENDYN SANDESH HALTHOOR-25-11.txt"
 git commit -m "Your updated commit message"
+
 Issue 3: Change the previous commit message
 You initially created:
 CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026
@@ -253,19 +255,17 @@ Warning: git restore can discard local modifications. Use it only when you inten
 
 10. Daily SOP – Whenever you update your resume
 This is the most important procedure to follow every time you update your resume.
-
 Step 1 – Open the project
 cd C:\DEVOPS\SUPPORT-RESUME-VERSION
 Step 2 – Get the latest GitHub changes
 git pull origin main
 Step 3 – Update your resume
-
 Edit your TXT, PDF or DOCX files.
 
 Step 4 – Check changes
 git status
-Step 5 – Stage the updated file
 
+Step 5 – Stage the updated file
 For TXT:
 git add "CENDYN SANDESH HALTHOOR-25-11.txt"
 For DOCX:
@@ -329,48 +329,50 @@ You now have a reusable Git/GitHub SOP for maintaining your resume repository an
 
 
 
+
+COMMANDS USED IN THIS PROJECT
 Id CommandLine                                                                                                                  -- -----------                                                                                                           
    1 try { . "c:\Users\Dell.DESKTOP-OEM7ACI\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\out\vs\workbench\c...
-   2 git clone https://github.com/shalthoor/SUPPORT-RESUME-VERSION.                                                                
-   3 git clone https://github.com/shalthoor/SUPPORT-RESUME-VERSION.git                                                             
-   4 dir                                                                                                                           
-   5 cd SUPPORT-RESUME-VERSION                                                                                                     
-   6 git init                                                                                                                      
-   7 git status                                                                                                                    
-   8 git add .                                                                                                                     
-   9 git commit -m "my initial resume format V1"                                                                                   
-  10 git push origin main                                                                                                          
-  11 git status                                                                                                                    
-  12 git add                                                                                                                       
-  13 git add .                                                                                                                     
-  14 git commit -m "i have updated my rresume on 26/11/26 V2"                                                                      
-  15 git push origin main                                                                                                          
-  16 git status                                                                                                                    
-  17 git add .                                                                                                                     
-  18 git commit -m "i have updated my resume on 27-11-2026 V3"                                                                     
-  19 git push origin main                                                                                                          
-  20 git status                                                                                                                    
-  21 git add CENDYN SANDESH HALTHOOR-25-11.txt                                                                                     
-  22 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                                   
-  23 git commit -m "this is my resume in text format updated on 25-11-2026 V11"                                                    
-  24 git push origin main                                                                                                          
-  25 git status                                                                                                                    
-  26 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                                   
-  27 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026"                                              
-  28 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026 V12"                                          
-  29 git commit --amend -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026 V12"                                  
-  30 git log -1 --oneline                                                                                                          
-  31 git push origin main                                                                                                          
-  32 git status                                                                                                                    
-  33 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                                   
-  34 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 27-11-2026 V13"                                          
-  35 git log -1 --oneline                                                                                                          
-  36 git status                                                                                                                    
-  37 git push origin main                                                                                                          
-  38 git status                                                                                                                    
-  39 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                                   
-  40 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated for git repo on 01-12-2026 V14"                             
-  41 git log -1 --oneline                                                                                                          
-  42 git push origin main                                                                                                          
-  43 git status                                                                                                                    
+   2 git clone https://github.com/shalthoor/SUPPORT-RESUME-VERSION.                                                        
+   3 git clone https://github.com/shalthoor/SUPPORT-RESUME-VERSION.git                                                      
+   4 dir                                                                                                                    
+   5 cd SUPPORT-RESUME-VERSION                                                                                              
+   6 git init                                                                                                               
+   7 git status                                                                                                             
+   8 git add .                                                                                                             
+   9 git commit -m "my initial resume format V1"                                                                           
+  10 git push origin main                                                                                                   
+  11 git status                                                                                                             
+  12 git add                                                                                                                
+  13 git add .                                                                                                              
+  14 git commit -m "i have updated my rresume on 26/11/26 V2"                                                               
+  15 git push origin main                                                                                                   
+  16 git status                                                                                                             
+  17 git add .                                                                                                              
+  18 git commit -m "i have updated my resume on 27-11-2026 V3"                                                             
+  19 git push origin main                                                                                                   
+  20 git status                                                                                                             
+  21 git add CENDYN SANDESH HALTHOOR-25-11.txt                                                                              
+  22 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                            
+  23 git commit -m "this is my resume in text format updated on 25-11-2026 V11"                                             
+  24 git push origin main                                                                                                   
+  25 git status                                                                                                             
+  26 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                            
+  27 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026"                                       
+  28 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026 V12"                                  
+  29 git commit --amend -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026 V12"                           
+  30 git log -1 --oneline                                                                                                   
+  31 git push origin main                                                                                                 
+  32 git status                                                                                                             
+  33 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                            
+  34 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 27-11-2026 V13"                                   
+  35 git log -1 --oneline                                                                                                   
+  36 git status                                                                                                             
+  37 git push origin main                                                                                                  
+  38 git status                                                                                                             
+  39 git add "CENDYN SANDESH HALTHOOR-25-11.txt"                                                                           
+  40 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated for git repo on 01-12-2026 V14"                      
+  41 git log -1 --oneline                                                                                                   
+  42 git push origin main                                                                                                   
+  43 git status                                                                                                             
   44 git add "README.md" 
