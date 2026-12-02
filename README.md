@@ -2,7 +2,7 @@
 I HAVE DIFFERENT VERSION OF MY SUPPORT ENGINEER RESUME
 
 
-Complete SOP – Git & GitHub Resume Version Control Project
+Complete SOP1 – Git & GitHub Resume Version Control Project
 Project successfully pushed to GitHub
 This SOP documents your actual project using Windows PowerShell + Git + GitHub to maintain different versions of your Technical Support Engineer resume.
 
