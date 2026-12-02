@@ -15,6 +15,7 @@ The project demonstrates how to:
 - Push changes to GitHub.
 - Verify local and remote repository synchronization.
 - Maintain a version history (V1 to V14).
+
 1. Project overview
 Component	Configuration
 Project name	SUPPORT-RESUME-VERSION
@@ -29,26 +30,9 @@ Version history	V1 to V14
 File formats	PDF, TXT, DOCX
 
 GitHub repository:
-Open SUPPORT-RESUME-VERSION on GitHub2. Project architecture
-Windows Laptop
-
-PowerShell / Git
-
-Working directory
-
-C:\DEVOPS\SUPPORT-RESUME-VERSION
-PDF resume versions
-
-TXT resume versions
-
-DOCX resume versions
+Open SUPPORT-RESUME-VERSION on GitHub
 
 
-Local Git repository (.git)
-
-Working tree → Staging area → Local commits
-
-git push / git pull
 
 2. Project architecture
 Windows Laptop
@@ -68,6 +52,8 @@ origin / main
 Workflow:
 
 Edit → git status → git add → git commit → git push → git status
+
+
 3. Initial project setup
 Step 1: Open PowerShell
 Navigate to your project directory.
@@ -87,6 +73,8 @@ Expected remote:
 origin  https://github.com/shalthoor/SUPPORT-RESUME-VERSION.git (fetch)
 origin  https://github.com/shalthoor/SUPPORT-RESUME-VERSION.git (push)
 Important: You already cloned the repository, so git init is unnecessary. Cloning automatically initializes the local Git repository.
+
+
 4. Resume version management
 Your project maintained the following sequence of updates.
 Version	File	Commit message / activity
@@ -97,12 +85,13 @@ V11	TXT – 25-11	Text resume created
 V12	TXT – 25-11	Updated on 26-11
 V13	TXT – 25-11	Updated on 27-11
 V14	TXT – 25-11	Updated for Git repository on 01-12
-These versions reflect your recorded Git activity. The DOCX file CENDYN SANDESH HALTHOOR-27-11.docx was also present as an untracked file in the latest recorded status. Pasted text(20261202-032718).txt
- Pasted text(20261202-032718).txt
- Pasted text(20261202-032718).txt
+These versions reflect your recorded Git activity.
+The DOCX file CENDYN SANDESH HALTHOOR-27-11.docx was also present as an untracked file in the latest recorded status. Pasted text(20261202-032718).txt
+Pasted text(20261202-032718).txt
+Pasted text(20261202-032718).txt
 
 
-5. Git commands used in your actual project
+6. Git commands used in your actual project
 Step 1: Check file status
 git status
 This identifies:
@@ -110,42 +99,28 @@ This identifies:
 - New untracked files.
 - Staged files.
 - Uncommitted changes.
-
-
-
 Step 2: Add files to staging
 For a specific file:
 git add "CENDYN SANDESH HALTHOOR-25-11.txt"
 For all modified and new files:
 git add .
 Why quotation marks?
-
 Your filenames contain spaces. Quotation marks ensure Git recognizes the complete filename as one argument.
-
-
 Step 3: Commit changes
 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated for git repo on 01-12-2026 V14"
 A commit saves a snapshot of the staged changes in your local Git history.
-
-
 Step 4: Verify the latest commit
 git log -1 --oneline
 Your recorded latest commit was:
 c2696f3 CENDYN SANDESH HALTHOOR-25-11.txt file was updated for git repo on 01-12-2026 V14
-
-
 Step 5: Push changes to GitHub
 git push origin main
 This uploads your local commits to the remote GitHub main branch.
-
-
-
 Step 6: Verify synchronization
 git status
 Expected successful result:
 On branch main
 Your branch is up to date with 'origin/main'.
-
 nothing to commit, working tree clean
 This is the ideal final state.
 
@@ -159,7 +134,6 @@ fatal: pathspec 'CENDYN' did not match any files
 Solution:
 git add "CENDYN SANDESH HALTHOOR-25-11.txt"
 Explanation: PowerShell passes unquoted words as separate arguments.
-
 Issue 2: Nothing added to commit
 You executed:
 git commit -m "CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026 V12"
@@ -169,7 +143,6 @@ Reason: Git had no newly staged changes. Your DOCX file was untracked, and the T
 Solution:
 git add "CENDYN SANDESH HALTHOOR-25-11.txt"
 git commit -m "Your updated commit message"
-
 Issue 3: Change the previous commit message
 You initially created:
 CENDYN SANDESH HALTHOOR-25-11.txt file was updated on 26-11-2026
@@ -202,27 +175,20 @@ Meaning:
 Pasted text(20261202-032718).txt
 
 
+
 7. Understanding Git architecture
 Git four-stage workflow
 1. Working Directory
-   
    You create or edit your resume files.
-   
    Example: TXT, PDF and DOCX
 2. Staging Area
    git add .
-   
-   
    Selects changes for the next commit.
 3. Local Repository
    git commit -m "Resume updated V14"
-   
-   
    Saves the selected snapshot in Git history.
 4. Remote Repository
    git push origin main
-   
-   
    Publishes local commits to GitHub.
 Important Git terminology
 Term	Function
@@ -361,8 +327,9 @@ Final project result: Your recorded Git history confirms successful uploads of P
 
 You now have a reusable Git/GitHub SOP for maintaining your resume repository and demonstrating practical version-control skills in a DevOps interview.
 
-Id CommandLine                                                                                                                   
-  -- -----------                                                                                                                   
+
+
+Id CommandLine                                                                                                                  -- -----------                                                                                                           
    1 try { . "c:\Users\Dell.DESKTOP-OEM7ACI\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\out\vs\workbench\c...
    2 git clone https://github.com/shalthoor/SUPPORT-RESUME-VERSION.                                                                
    3 git clone https://github.com/shalthoor/SUPPORT-RESUME-VERSION.git                                                             
