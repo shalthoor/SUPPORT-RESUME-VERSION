@@ -375,4 +375,4 @@ Id CommandLine                                                                  
   41 git log -1 --oneline                                                                                                   
   42 git push origin main                                                                                                   
   43 git status                                                                                                             
-  44 git add "README.md" 
+  44 git add "README.md"
