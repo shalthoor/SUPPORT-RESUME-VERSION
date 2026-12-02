@@ -176,6 +176,76 @@ Meaning:
 - pushed: Changes have been uploaded to GitHub.
 Pasted text(20261202-032718).txt
 
+Issue 5: Resolve a README conflict during an interactive rebase
+
+This procedure records how the README conflict was diagnosed and resolved in this repository. Run every command from the repository folder in PowerShell:
+
+cd C:\DEVOPS\SUPPORT-RESUME-VERSION
+
+Step 1: Confirm the repository and rebase state
+git status
+git diff --name-only --diff-filter=U
+
+The status should say that an interactive rebase is in progress and identify the unmerged file. In this incident, the unmerged file was README.md and the rebase was replaying commit 98abaf6 onto 96fd8fb. Run these checks in the same repository and close together in time: an older status output had named a DOCX, but the live status showed README.md as unmerged and the DOCX as untracked.
+
+An untracked file is not a rebase conflict. Do not stage it while resolving README.md unless you separately intend to add it to Git.
+
+Step 2: Inspect the conflict before editing
+git diff --cc -- README.md
+git ls-files -u
+
+The combined diff shows the competing README changes. The index stages mean:
+- Stage 1 is the common ancestor.
+- Stage 2 is the current rebased/base side.
+- Stage 3 is the commit being replayed.
+
+During a rebase, do not assume that “ours” and “theirs” correspond to what you expected from a normal merge. Review the content from both sides before choosing what to keep:
+git show :2:README.md
+git show :3:README.md
+
+The working file may already have been manually edited and have no literal conflict-marker lines, while Git still reports it as unmerged. Git considers the conflict resolved only after the finished file is staged.
+
+Step 3: Handle a VS Code “file is newer” save warning
+
+The warning means the editor buffer and the file saved on disk differ. Do not blindly choose Overwrite, because that can replace newer disk content with an older editor buffer.
+
+Use VS Code Compare to review both versions. Copy any intended unsaved edits into the newer file, or close the stale editor without saving and reopen README.md from disk. In this incident, the editor snapshot differed only in spacing around the command list; the on-disk content was retained.
+
+Step 4: Edit and validate README.md
+
+Keep the intended content from both sides, remove any literal conflict markers (<<<<<<<, ======= and >>>>>>>) if present, and save the file. Check for whitespace errors:
+git diff --check
+
+In this incident, this check found trailing whitespace after the final command-list entry. Removing that whitespace made the check pass. A VS Code startup/bootstrap command is not a project Git command; omit it from a project command list unless there is a specific reason to document it.
+
+Step 5: Stage only the resolved README
+git add -- README.md
+git status --short
+git diff --name-only --diff-filter=U
+
+Confirm README.md is staged and no longer appears in the unmerged-file list. Do not use git add . during conflict resolution: it can also stage unrelated files such as an untracked resume document.
+
+Step 6: Continue the rebase
+git rebase --continue
+
+If Git opens an editor for the commit message, keep the existing message, save, and close the editor. In a non-interactive terminal, this command continues with the existing message:
+git -c core.editor=true rebase --continue
+
+Use git rebase --abort only when you intend to cancel the entire rebase and return to the pre-rebase branch state. Use git rebase --skip only when you intend to omit the commit currently being replayed; skipping can discard that commit's changes. Neither command is a routine conflict-resolution step.
+
+Step 7: Verify the result
+git status --short --branch
+git status
+git log -3 --oneline --graph --decorate
+git diff --check
+
+In this incident, Git reported that the rebase completed and created commit 1351183. The branch was one commit ahead of origin/main, and the DOCX remained untracked. This means the rebase succeeded; the local commit has not yet been pushed.
+
+Review the commit and files before publishing. If you intend to publish the rebased commit, push it with:
+git push origin main
+
+Do not add the untracked DOCX unless you have reviewed it and decided it belongs in the repository. Resume files can contain personal information, so check repository visibility and contents before pushing.
+
 
 
 7. Understanding Git architecture
